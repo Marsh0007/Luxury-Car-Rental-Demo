@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veloura Drive | Luxury Car Rental</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <main>
+    <!-- Hero -->
+<!-- Hero -->
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80">
+  <source src="videos/Heros1.mp4">
+</video>
+
+  <div class="hero-video-overlay"></div>
+  <div class="hero-bg-glow hero-glow-1"></div>
+  <div class="hero-bg-glow hero-glow-2"></div>
+
+  <div class="container hero-grid">
+    <div class="hero-content reveal-up">
+      <p class="eyebrow">Luxury Mobility • Chauffeur • Prestige</p>
+      <h1>Arrive Like Presence Matters.</h1>
+      <p class="hero-text">
+        Veloura Drive delivers refined luxury rentals, chauffeur-led travel,
+        and premium mobility experiences designed for clients who expect more
+        than transportation.
+      </p>
+
+      <div class="hero-actions">
+        <a href="fleet.html" class="btn btn-gold">Explore Fleet</a>
+        <a href="booking.html" class="btn btn-outline">Reserve Now</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <h3>40+</h3>
+          <p>Luxury Vehicles</p>
+        </div>
+        <div class="stat-card">
+          <h3>24/7</h3>
+          <p>Concierge Access</p>
+        </div>
+        <div class="stat-card">
+          <h3>5★</h3>
+          <p>Client Standard</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal-right">
+      <div class="hero-image-card">
+        <img
+          src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80"
+          alt="Luxury performance car"
+        />
+
+        <div class="hero-overlay-badge">
+          <span>Veloura Signature Collection</span>
+        </div>
+
+        <div class="floating-card floating-card-top">
+          <p class="floating-label">Featured Class</p>
+          <h4>Executive Black Edition</h4>
+        </div>
+
+        <div class="floating-card floating-card-bottom">
+          <p class="floating-label">From</p>
+          <h4>€390 / day</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Booking Strip -->
+    <section class="booking-strip-section">
+      <div class="container">
+        <form class="booking-strip reveal-up" id="quickBookingForm">
+          <div class="booking-field">
+            <label for="pickup">Pickup</label>
+            <input type="text" id="pickup" placeholder="Berlin, Germany" />
+          </div>
+
+          <div class="booking-field">
+            <label for="dropoff">Dropoff</label>
+            <input type="text" id="dropoff" placeholder="Munich, Germany" />
+          </div>
+
+          <div class="booking-field">
+            <label for="date">Date</label>
+            <input type="date" id="date" />
+          </div>
+
+          <div class="booking-field">
+            <label for="category">Category</label>
+            <select id="category">
+              <option>Luxury Sedan</option>
+              <option>Executive SUV</option>
+              <option>Chauffeur Class</option>
+              <option>Wedding Prestige</option>
+            </select>
+          </div>
+
+          <div class="booking-action">
+            <button type="submit" class="btn btn-gold btn-full">Check Availability</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Featured Fleet -->
+    <section class="featured-fleet section-space">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="section-tag">Featured Fleet</p>
+          <h2>Selected for Prestige, Comfort, and Impact</h2>
+          <p>
+            Our collection is curated for executive travel, weddings, airport transfers,
+            events, and memorable luxury arrivals.
+          </p>
+        </div>
+
+        <div class="fleet-grid">
+          <article class="fleet-card reveal-up">
+            <div class="fleet-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=80"
+                alt="Mercedes S-Class"
+              />
+              <span class="fleet-badge">Luxury Sedan</span>
+            </div>
+            <div class="fleet-card-content">
+              <div class="fleet-top">
+                <h3>Mercedes S-Class</h3>
+                <span>€420 / day</span>
+              </div>
+              <p>Elegant flagship comfort crafted for VIP city travel and executive presence.</p>
+              <div class="fleet-specs">
+                <span>4 Seats</span>
+                <span>Automatic</span>
+                <span>Premium Interior</span>
+              </div>
+              <div class="fleet-actions">
+                <a href="booking.html" class="btn btn-outline">Book Now</a>
+                <button class="mini-link demo-toast-btn" data-message="3D fleet preview will be connected on the Fleet page.">
+                  View 3D
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="fleet-card reveal-up">
+            <div class="fleet-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=80"
+                alt="BMW 7 Series"
+              />
+              <span class="fleet-badge">Executive Class</span>
+            </div>
+            <div class="fleet-card-content">
+              <div class="fleet-top">
+                <h3>BMW 7 Series</h3>
+                <span>€390 / day</span>
+              </div>
+              <p>Executive luxury with powerful road presence and a refined modern cabin.</p>
+              <div class="fleet-specs">
+                <span>4 Seats</span>
+                <span>Automatic</span>
+                <span>Business Elite</span>
+              </div>
+              <div class="fleet-actions">
+                <a href="booking.html" class="btn btn-outline">Book Now</a>
+                <button class="mini-link demo-toast-btn" data-message="Interactive BMW showcase can be added in the next phase.">
+                  View 3D
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="fleet-card reveal-up">
+            <div class="fleet-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=80"
+                alt="Range Rover"
+              />
+              <span class="fleet-badge">Luxury SUV</span>
+            </div>
+            <div class="fleet-card-content">
+              <div class="fleet-top">
+                <h3>Range Rover</h3>
+                <span>€480 / day</span>
+              </div>
+              <p>Confident SUV luxury for premium transfers, weddings, and statement arrivals.</p>
+              <div class="fleet-specs">
+                <span>5 Seats</span>
+                <span>Automatic</span>
+                <span>Command Comfort</span>
+              </div>
+              <div class="fleet-actions">
+                <a href="booking.html" class="btn btn-outline">Book Now</a>
+                <button class="mini-link demo-toast-btn" data-message="Range Rover showroom mode can be added as a real GLB model later.">
+                  View 3D
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Story Section -->
+<section class="brand-story section-space">
+  <div class="container brand-story-grid">
+    <div class="brand-story-visual reveal-left">
+      <div class="brand-story-image-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?auto=format&fit=crop&w=1400&q=80"
+          alt="Luxury chauffeur experience"
+        />
+        <div class="brand-story-badge badge-top">
+          <span>Concierge-Led Luxury</span>
+        </div>
+        <div class="brand-story-badge badge-bottom">
+          <span>Crafted for Presence</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="brand-story-content reveal-right">
+      <p class="section-tag">The Veloura Standard</p>
+      <h2>Luxury Travel, Curated With Intent.</h2>
+      <p class="brand-story-text">
+        Veloura Drive is built around refined movement, executive timing, and the kind
+        of arrival that feels considered from the very first moment. We do not simply
+        provide vehicles — we shape premium travel experiences for business, events,
+        weddings, and elevated city mobility.
+      </p>
+
+      <div class="brand-story-points">
+        <div class="brand-story-point">
+          <span class="story-mark">01</span>
+          <div>
+            <h4>Concierge Support</h4>
+            <p>Private guidance and premium coordination for every reservation.</p>
+          </div>
+        </div>
+
+        <div class="brand-story-point">
+          <span class="story-mark">02</span>
+          <div>
+            <h4>Handpicked Fleet</h4>
+            <p>Luxury sedans and executive SUVs chosen for comfort and presence.</p>
+          </div>
+        </div>
+
+        <div class="brand-story-point">
+          <span class="story-mark">03</span>
+          <div>
+            <h4>Event & VIP Ready</h4>
+            <p>Designed for business travel, weddings, premium arrivals, and more.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-actions brand-story-actions">
+        <a href="fleet.html" class="btn btn-gold">Discover the Fleet</a>
+        <a href="contact.html" class="btn btn-outline">Contact Concierge</a>
+      </div>
+    </div>
+  </div>
+</section>
+    <!-- Experience -->
+    <section class="experience-preview section-space">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="section-tag">Luxury Experiences</p>
+          <h2>More Than Travel. A Curated Arrival Experience.</h2>
+          <p>
+            Each service is designed around elegance, timing, and premium presentation.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <div class="experience-card reveal-up">
+            <h3>Airport Transfers</h3>
+            <p>Private, seamless, and refined transfers for arrivals that feel effortless.</p>
+          </div>
+
+          <div class="experience-card reveal-up">
+            <h3>Chauffeur Service</h3>
+            <p>Discreet professional travel for executive, city, or destination routes.</p>
+          </div>
+
+          <div class="experience-card reveal-up">
+            <h3>Wedding Prestige</h3>
+            <p>Luxury vehicles chosen to elevate your entrance and complete the occasion.</p>
+          </div>
+
+          <div class="experience-card reveal-up">
+            <h3>Executive Mobility</h3>
+            <p>Reliable high-end travel tailored for business schedules and premium clients.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta section-space">
+      <div class="container reveal-up">
+        <div class="cta-box">
+          <p class="section-tag">Reserve Prestige</p>
+          <h2>Elevate Every Journey With Veloura Drive</h2>
+          <p>
+            Discover a premium mobility experience built for elegance, impact, and comfort.
+          </p>
+
+          <div class="hero-actions">
+            <a href="booking.html" class="btn btn-gold">Book Luxury Ride</a>
+            <a href="contact.html" class="btn btn-outline">Contact Concierge</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+  <div id="toast" class="toast"></div>
+
+  <div id="footer"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

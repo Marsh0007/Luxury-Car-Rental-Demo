@@ -1,0 +1,633 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: #080808;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero-video-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(to right, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.38)),
+    linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.2));
+}
+
+.hero-bg-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.22;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-glow-1 {
+  width: 220px;
+  height: 220px;
+  background: rgba(212, 175, 55, 0.24);
+  top: 10%;
+  right: 10%;
+}
+
+.hero-glow-2 {
+  width: 180px;
+  height: 180px;
+  background: rgba(255, 255, 255, 0.06);
+  bottom: 10%;
+  left: 8%;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 64px;
+  padding: 110px 0 80px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(3rem, 6vw, 5.8rem);
+  line-height: 1.03;
+  margin-bottom: 22px;
+  max-width: 730px;
+}
+
+.hero-text {
+  color: var(--muted);
+  font-size: 1.08rem;
+  max-width: 620px;
+  margin-bottom: 34px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 38px;
+}
+
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.stat-card {
+  min-width: 155px;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+
+.stat-card h3 {
+  font-family: "Poppins", sans-serif;
+  color: var(--gold-soft);
+  font-size: 1.6rem;
+  margin-bottom: 4px;
+}
+
+.stat-card p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.hero-image-card {
+  position: relative;
+  border-radius: 34px;
+  overflow: hidden;
+  border: 1px solid rgba(230, 199, 102, 0.18);
+  box-shadow: var(--shadow);
+  min-height: 640px;
+  isolation: isolate;
+  backdrop-filter: blur(10px);
+  background: rgba(10, 10, 10, 0.28);
+}
+
+@media (max-width: 768px) {
+  .hero-video {
+    object-position: center;
+  }
+
+  .hero-video-overlay {
+    background:
+      linear-gradient(to right, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.52)),
+      linear-gradient(to top, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.28));
+  }
+}
+
+.hero-image-card img {
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.02);
+}
+
+.hero-image-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.08)),
+    linear-gradient(to right, rgba(0, 0, 0, 0.16), transparent 40%);
+}
+
+.hero-overlay-badge {
+  position: absolute;
+  left: 24px;
+  bottom: 24px;
+  z-index: 2;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: rgba(11, 11, 11, 0.78);
+  border: 1px solid rgba(230, 199, 102, 0.28);
+  color: var(--white);
+}
+
+
+.floating-card {
+  position: absolute;
+  z-index: 2;
+  min-width: 190px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(14, 14, 14, 0.82);
+  border: 1px solid rgba(230, 199, 102, 0.18);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+}
+
+.floating-card-top {
+  top: 24px;
+  right: 24px;
+}
+
+.floating-card-bottom {
+  right: 24px;
+  bottom: 86px;
+}
+
+.floating-label {
+  color: var(--gold-soft);
+  font-size: 0.82rem;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.floating-card h4 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.booking-strip-section {
+  margin-top: -46px;
+  position: relative;
+  z-index: 5;
+}
+
+.booking-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  padding: 22px;
+  border-radius: 26px;
+  background: rgba(18, 18, 18, 0.9);
+  border: 1px solid rgba(230, 199, 102, 0.15);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(18px);
+}
+
+.booking-field label {
+  display: block;
+  color: var(--gold-soft);
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.booking-field input,
+.booking-field select {
+  width: 100%;
+  padding: 14px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: #111;
+  color: var(--white);
+}
+
+.booking-field input:focus,
+.booking-field select:focus {
+  border-color: rgba(230, 199, 102, 0.4);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.08);
+}
+
+.booking-action {
+  display: flex;
+  align-items: end;
+}
+
+.featured-fleet .section-heading {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.fleet-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.fleet-card {
+  background: linear-gradient(180deg, #171717 0%, #101010 100%);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.fleet-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(230, 199, 102, 0.24);
+  box-shadow: var(--shadow);
+}
+
+.fleet-image-wrap {
+  position: relative;
+}
+
+.fleet-image-wrap img {
+  height: 255px;
+  object-fit: cover;
+}
+
+.fleet-badge {
+  position: absolute;
+  left: 18px;
+  top: 18px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(11, 11, 11, 0.78);
+  border: 1px solid rgba(230, 199, 102, 0.24);
+  color: var(--white);
+  font-size: 0.84rem;
+}
+
+.fleet-card-content {
+  padding: 24px;
+}
+
+.fleet-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.fleet-top h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.3rem;
+}
+
+.fleet-top span {
+  color: var(--gold-soft);
+  font-weight: 700;
+}
+
+.fleet-card p {
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.fleet-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.fleet-specs span {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.fleet-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.mini-link {
+  background: transparent;
+  border: none;
+  color: var(--gold-soft);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.mini-link:hover {
+  color: var(--white);
+}
+
+/* Brand story section */
+.brand-story {
+  position: relative;
+}
+
+.brand-story-grid {
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  gap: 46px;
+  align-items: center;
+}
+
+.brand-story-image-wrap {
+  position: relative;
+  min-height: 620px;
+  border-radius: 30px;
+  overflow: hidden;
+  border: 1px solid rgba(230, 199, 102, 0.18);
+  box-shadow: var(--shadow);
+}
+
+.brand-story-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-story-image-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.08)),
+    linear-gradient(to right, rgba(0, 0, 0, 0.18), transparent 40%);
+}
+
+.brand-story-badge {
+  position: absolute;
+  z-index: 2;
+  padding: 12px 16px;
+  border-radius: 999px;
+  background: rgba(14, 14, 14, 0.8);
+  border: 1px solid rgba(230, 199, 102, 0.2);
+  backdrop-filter: blur(14px);
+}
+
+.brand-story-badge span {
+  color: var(--white);
+  font-size: 0.88rem;
+}
+
+.badge-top {
+  top: 22px;
+  right: 22px;
+}
+
+.badge-bottom {
+  left: 22px;
+  bottom: 22px;
+}
+
+.brand-story-content h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  line-height: 1.14;
+  margin-bottom: 18px;
+  max-width: 620px;
+}
+
+.brand-story-text {
+  color: var(--muted);
+  font-size: 1.03rem;
+  margin-bottom: 28px;
+  max-width: 620px;
+}
+
+.brand-story-points {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.brand-story-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+}
+
+.story-mark {
+  min-width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(212, 175, 55, 0.12);
+  color: var(--gold-soft);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.brand-story-point h4 {
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 4px;
+  font-size: 1rem;
+}
+
+.brand-story-point p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.brand-story-actions {
+  margin-bottom: 0;
+}
+
+/* Experience preview */
+.experience-preview .section-heading {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.experience-card,
+.cta-box {
+  border-radius: 20px;
+  background: linear-gradient(180deg, #171717, #101010);
+  border: 1px solid var(--border);
+}
+
+.experience-card {
+  padding: 28px 24px;
+  transition: var(--transition);
+}
+
+.experience-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(230, 199, 102, 0.2);
+}
+
+.experience-card h3 {
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 12px;
+}
+
+.experience-card p {
+  color: var(--muted);
+}
+
+.cta-box {
+  padding: 54px;
+  text-align: center;
+  background:
+    radial-gradient(circle at top, rgba(212, 175, 55, 0.12), transparent 22%),
+    linear-gradient(180deg, #171717, #101010);
+}
+
+.cta-box h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  margin-bottom: 14px;
+}
+
+.cta-box p {
+  color: var(--muted);
+  max-width: 700px;
+  margin: 0 auto 28px;
+}
+
+.cta-box .hero-actions {
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+/* model-viewer progress bar */
+.progress-bar {
+  display: block;
+  width: 60%;
+  height: 4px;
+  max-width: 320px;
+  position: absolute;
+  left: 50%;
+  bottom: 26px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  z-index: 3;
+}
+
+.progress-bar.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.update-bar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+  transition: width 0.25s ease;
+}
+
+@media (max-width: 1100px) {
+  .hero-grid,
+  .brand-story-grid {
+  grid-template-columns: 1fr;
+  }
+
+  .fleet-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .experience-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .booking-strip {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .booking-action {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-grid {
+    padding: 90px 0 60px;
+  }
+
+  .hero-image-card {
+    min-height: 420px;
+  }
+
+  .floating-card-top,
+  .floating-card-bottom {
+    position: static;
+    margin: 12px;
+  }
+
+  .fleet-grid,
+  .experience-grid,
+  .booking-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .fleet-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .booking-action {
+    grid-column: span 1;
+  }
+
+  .brand-story-image-wrap {
+    min-height: 420px;
+  }
+
+  .cta-box {
+    padding: 34px 22px;
+  }
+}

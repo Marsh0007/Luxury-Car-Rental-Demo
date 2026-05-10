@@ -1,0 +1,424 @@
+.fleet-intro {
+  padding: 120px 0 50px;
+  background:
+    radial-gradient(circle at top right, rgba(212, 175, 55, 0.12), transparent 22%),
+    linear-gradient(135deg, #080808 0%, #101010 50%, #0b0b0b 100%);
+}
+
+.fleet-intro-content {
+  max-width: 850px;
+  text-align: center;
+}
+
+.fleet-intro-content h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(2.6rem, 5vw, 4.6rem);
+  line-height: 1.08;
+  margin-bottom: 18px;
+}
+
+.fleet-intro-content p:not(.eyebrow) {
+  color: var(--muted);
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: 1.04rem;
+}
+
+.showroom-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.showcase-panel,
+.selector-panel,
+.fleet-cta-box,
+.collection-card,
+.ribbon-item,
+.meta-box {
+  background: linear-gradient(180deg, #171717, #101010);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+}
+
+.showcase-panel {
+  overflow: hidden;
+}
+
+.showcase-media {
+  padding: 18px 18px 0;
+}
+
+.showcase-media-top {
+  display: flex;
+  gap: 8px;
+  padding: 4px 4px 16px;
+}
+
+.viewer-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.showcase-stage {
+  position: relative;
+  min-height: 560px;
+  border-radius: 20px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top, rgba(212, 175, 55, 0.12), transparent 30%),
+    linear-gradient(180deg, #181818, #101010);
+}
+
+.showcase-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(212, 175, 55, 0.08), transparent 35%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.showcase-badge {
+  position: absolute;
+  z-index: 3;
+  padding: 12px 14px;
+  border-radius: 999px;
+  background: rgba(14, 14, 14, 0.78);
+  border: 1px solid rgba(230, 199, 102, 0.18);
+  backdrop-filter: blur(14px);
+}
+
+.showcase-badge span {
+  color: var(--white);
+  font-size: 0.88rem;
+}
+
+.badge-top {
+  right: 18px;
+  top: 18px;
+}
+
+.badge-bottom {
+  left: 18px;
+  bottom: 24px;
+}
+
+.showcase-content {
+  padding: 28px;
+}
+
+.showcase-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.showcase-header-row h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 4px;
+}
+
+#viewerSubtitle {
+  color: var(--gold-soft);
+  font-weight: 600;
+}
+
+.showcase-price {
+  padding: 12px 16px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+  color: #111;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.showcase-description {
+  color: var(--muted);
+  margin-bottom: 26px;
+  max-width: 720px;
+}
+
+.showcase-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.meta-box {
+  padding: 18px;
+}
+
+.meta-box span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin-bottom: 6px;
+}
+
+.meta-box strong {
+  color: var(--white);
+  font-size: 1rem;
+}
+
+.viewer-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.viewer-angle-btn {
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #111;
+  color: var(--muted);
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: 600;
+}
+
+.viewer-angle-btn:hover,
+.viewer-angle-btn.active {
+  color: #111;
+  background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+  border-color: transparent;
+}
+
+.showcase-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.selector-panel {
+  padding: 24px;
+  position: sticky;
+  top: 100px;
+}
+
+.selector-panel-head {
+  margin-bottom: 22px;
+}
+
+.selector-panel-head h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.4rem;
+}
+
+.vehicle-selector-list {
+  display: grid;
+  gap: 14px;
+}
+
+.vehicle-selector {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  padding: 12px;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  cursor: pointer;
+  text-align: left;
+  transition: var(--transition);
+}
+
+.vehicle-selector img {
+  width: 90px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.vehicle-selector-info h4 {
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 4px;
+  font-size: 1rem;
+  color: var(--white);
+}
+
+.vehicle-selector-info p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.vehicle-selector:hover,
+.vehicle-selector.active {
+  border-color: rgba(230, 199, 102, 0.28);
+  background: rgba(230, 199, 102, 0.06);
+}
+
+.fleet-ribbon {
+  padding: 0 0 20px;
+}
+
+.fleet-ribbon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.ribbon-item {
+  padding: 24px;
+  text-align: center;
+}
+
+.ribbon-item h4 {
+  font-family: "Poppins", sans-serif;
+  color: var(--gold-soft);
+  margin-bottom: 8px;
+}
+
+.ribbon-item p {
+  color: var(--muted);
+}
+
+.fleet-collection .section-heading {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.fleet-collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.collection-card {
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.collection-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(230, 199, 102, 0.24);
+  box-shadow: var(--shadow);
+}
+
+.collection-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.collection-card-content {
+  padding: 22px;
+}
+
+.collection-card-content h3 {
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 10px;
+}
+
+.collection-card-content p {
+  color: var(--muted);
+}
+
+.fleet-cta-box {
+  padding: 54px;
+  text-align: center;
+  background:
+    radial-gradient(circle at top, rgba(212, 175, 55, 0.12), transparent 22%),
+    linear-gradient(180deg, #171717, #101010);
+}
+
+.fleet-cta-box h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  margin-bottom: 14px;
+}
+
+.fleet-cta-box p {
+  color: var(--muted);
+  max-width: 700px;
+  margin: 0 auto 28px;
+}
+
+.fleet-cta-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* progress bar */
+.progress-bar {
+  display: block;
+  width: 60%;
+  height: 4px;
+  max-width: 320px;
+  position: absolute;
+  left: 50%;
+  bottom: 26px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  z-index: 3;
+}
+
+.progress-bar.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.update-bar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+  transition: width 0.25s ease;
+}
+
+@media (max-width: 1200px) {
+  .showroom-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .selector-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 992px) {
+  .fleet-ribbon-grid,
+  .fleet-collection-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .fleet-intro {
+    padding: 100px 0 40px;
+  }
+
+  .showcase-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .showcase-meta-grid,
+  .fleet-ribbon-grid,
+  .fleet-collection-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .showcase-stage {
+    min-height: 420px;
+  }
+
+  .fleet-cta-box {
+    padding: 34px 22px;
+  }
+}

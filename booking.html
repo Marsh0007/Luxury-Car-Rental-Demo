@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking | Veloura Drive</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/booking.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="booking-hero">
+      <div class="container booking-hero-content reveal-up">
+        <p class="eyebrow">Reservation</p>
+        <h1>Reserve Your Premium Journey.</h1>
+        <p>
+          Choose your route, dates, and preferences. Veloura Drive will shape the rest around comfort and precision.
+        </p>
+      </div>
+    </section>
+
+    <!-- Booking Layout -->
+    <section class="booking-layout section-space">
+      <div class="container booking-grid">
+
+        <!-- Form -->
+        <div class="booking-form-panel reveal-left">
+          <p class="section-tag">Booking Details</p>
+          <h2>Plan the Experience</h2>
+
+          <form id="bookingForm">
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label>Pickup Location</label>
+                <input type="text" placeholder="Berlin Airport" required />
+              </div>
+
+              <div class="form-group">
+                <label>Dropoff Location</label>
+                <input type="text" placeholder="Hotel / Destination" required />
+              </div>
+
+              <div class="form-group">
+                <label>Pickup Date</label>
+                <input type="date" required />
+              </div>
+
+              <div class="form-group">
+                <label>Return Date</label>
+                <input type="date" required />
+              </div>
+
+              <div class="form-group">
+                <label>Vehicle Type</label>
+                <select>
+                  <option>Luxury Sedan</option>
+                  <option>Executive Sedan</option>
+                  <option>Luxury SUV</option>
+                  <option>Prestige Class</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Passengers</label>
+                <select>
+                  <option>1-2</option>
+                  <option>3-4</option>
+                  <option>5-6</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group full">
+              <label>Special Notes</label>
+              <textarea rows="4" placeholder="Any premium request, timing note, or event details..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold">Submit Reservation</button>
+          </form>
+        </div>
+
+        <!-- Summary -->
+        <div class="booking-summary-panel reveal-right">
+          <div class="summary-card">
+            <img
+              src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+              alt="Luxury booking"
+            />
+
+            <div class="summary-content">
+              <p class="section-tag">Selected Luxury</p>
+              <h3>Mercedes S-Class</h3>
+              <p>
+                Premium executive travel designed for business arrivals, airport transfers, and refined city movement.
+              </p>
+
+              <div class="summary-meta">
+                <div>
+                  <span>Daily Rate</span>
+                  <strong>€420</strong>
+                </div>
+
+                <div>
+                  <span>Service</span>
+                  <strong>Chauffeur Included</strong>
+                </div>
+
+                <div>
+                  <span>Support</span>
+                  <strong>Concierge Ready</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="extras-box">
+            <h4>Premium Add-ons</h4>
+
+            <label><input type="checkbox" /> Chauffeur Upgrade</label>
+            <label><input type="checkbox" /> Airport Meet & Assist</label>
+            <label><input type="checkbox" /> Wedding Decoration</label>
+            <label><input type="checkbox" /> VIP Waiting Service</label>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="booking-trust section-space">
+      <div class="container trust-grid reveal-up">
+        <div class="trust-item">
+          <h4>Flexible Reservation</h4>
+          <p>Adjust travel details before final confirmation.</p>
+        </div>
+
+        <div class="trust-item">
+          <h4>Premium Support</h4>
+          <p>Luxury booking assistance whenever needed.</p>
+        </div>
+
+        <div class="trust-item">
+          <h4>Private Service</h4>
+          <p>Designed for discretion and smooth coordination.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="booking-cta section-space">
+      <div class="container reveal-up">
+        <div class="booking-cta-box">
+          <p class="section-tag">Need Something Custom?</p>
+          <h2>Speak Directly With Our Concierge Team.</h2>
+          <p>
+            For executive schedules, wedding arrangements, and bespoke premium requests.
+          </p>
+
+          <div class="booking-actions">
+            <a href="contact.html" class="btn btn-gold">Contact Concierge</a>
+            <a href="fleet.html" class="btn btn-outline">View Fleet</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="scrollTopBtn" class="scroll-top-btn">↑</button>
+  <div id="toast" class="toast"></div>
+
+  <div id="footer"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

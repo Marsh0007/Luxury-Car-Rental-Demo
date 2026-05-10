@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fleet | Veloura Drive</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/fleet.css" />
+
+  <script
+    type="module"
+    src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"
+  ></script>
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <main>
+    <!-- Compact Intro -->
+    <section class="fleet-intro">
+      <div class="container fleet-intro-content reveal-up">
+        <p class="eyebrow">Veloura Showroom</p>
+        <h1>Choose the Right Vehicle for the Right Impression.</h1>
+        <p>
+          Discover a premium collection of luxury sedans, executive SUVs, and prestige vehicles
+          curated for business travel, VIP arrivals, weddings, and elevated city mobility.
+        </p>
+      </div>
+    </section>
+
+    <!-- Showroom First Layout -->
+    <section class="fleet-showroom section-space">
+      <div class="container showroom-layout">
+        <!-- Left Showcase -->
+        <div class="showcase-panel reveal-left">
+          <div class="showcase-media">
+            <div class="showcase-media-top">
+              <span class="viewer-dot"></span>
+              <span class="viewer-dot"></span>
+              <span class="viewer-dot"></span>
+            </div>
+
+            <div class="showcase-stage">
+              <model-viewer
+                id="fleetModelViewer"
+                src="https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+                poster="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+                alt="Interactive luxury vehicle preview"
+                camera-controls
+                auto-rotate
+                shadow-intensity="1"
+                exposure="1"
+                environment-image="neutral"
+                loading="eager"
+                reveal="auto"
+                camera-orbit="35deg 75deg 115%"
+                field-of-view="28deg"
+                style="width: 100%; height: 520px; background: transparent;"
+              >
+                <div class="progress-bar hide" slot="progress-bar">
+                  <div class="update-bar"></div>
+                </div>
+              </model-viewer>
+
+              <div class="showcase-badge badge-top">
+                <span id="viewerBadgeTop">Luxury Sedan</span>
+              </div>
+
+              <div class="showcase-badge badge-bottom">
+                <span id="viewerBadgeBottom">Showroom Active</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-content">
+            <p class="section-tag">Selected Vehicle</p>
+            <div class="showcase-header-row">
+              <div>
+                <h2 id="viewerTitle">Mercedes S-Class</h2>
+                <p id="viewerSubtitle">Executive Signature</p>
+              </div>
+              <div class="showcase-price" id="viewerPrice">€420 / day</div>
+            </div>
+
+            <p class="showcase-description" id="viewerDescription">
+              The flagship choice for timeless luxury, quiet comfort, chauffeur excellence,
+              and executive-level arrival presence.
+            </p>
+
+            <div class="showcase-meta-grid">
+              <div class="meta-box">
+                <span>Category</span>
+                <strong id="viewerCategory">Luxury Sedan</strong>
+              </div>
+              <div class="meta-box">
+                <span>Transmission</span>
+                <strong id="viewerTransmission">Automatic</strong>
+              </div>
+              <div class="meta-box">
+                <span>Best For</span>
+                <strong id="viewerUseCase">VIP / Business</strong>
+              </div>
+              <div class="meta-box">
+                <span>Experience</span>
+                <strong id="viewerExperience">Chauffeur / Airport</strong>
+              </div>
+            </div>
+
+            <div class="viewer-controls">
+              <button class="viewer-angle-btn active" data-orbit="35deg 75deg 115%">Front</button>
+              <button class="viewer-angle-btn" data-orbit="140deg 75deg 115%">Side</button>
+              <button class="viewer-angle-btn" data-orbit="220deg 75deg 115%">Rear</button>
+            </div>
+
+            <div class="showcase-actions">
+              <a href="booking.html" class="btn btn-gold">Reserve Vehicle</a>
+              <a href="contact.html" class="btn btn-outline">Speak to Concierge</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Selector List -->
+        <aside class="selector-panel reveal-right">
+          <div class="selector-panel-head">
+            <p class="section-tag">Vehicle Selector</p>
+            <h3>Browse the Collection</h3>
+          </div>
+
+          <div class="vehicle-selector-list">
+            <button
+              class="vehicle-selector active"
+              data-model="https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+              data-poster="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+              data-title="Mercedes S-Class"
+              data-subtitle="Executive Signature"
+              data-description="The flagship choice for timeless luxury, quiet comfort, chauffeur excellence, and executive-level arrival presence."
+              data-price="€420 / day"
+              data-category="Luxury Sedan"
+              data-transmission="Automatic"
+              data-usecase="VIP / Business"
+              data-experience="Chauffeur / Airport"
+              data-badge-top="Luxury Sedan"
+              data-badge-bottom="Showroom Active"
+            >
+              <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=500&q=80" alt="Mercedes S-Class">
+              <div class="vehicle-selector-info">
+                <h4>Mercedes S-Class</h4>
+                <p>Luxury Sedan</p>
+              </div>
+            </button>
+
+            <button
+              class="vehicle-selector"
+              data-model="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+              data-poster="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80"
+              data-title="BMW 7 Series"
+              data-subtitle="Executive Elite"
+              data-description="Modern executive luxury with dynamic elegance, premium cabin comfort, and refined business-class road presence."
+              data-price="€390 / day"
+              data-category="Executive Class"
+              data-transmission="Automatic"
+              data-usecase="Business / Event"
+              data-experience="Executive Travel"
+              data-badge-top="Executive Sedan"
+              data-badge-bottom="Profile Luxury"
+            >
+              <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=500&q=80" alt="BMW 7 Series">
+              <div class="vehicle-selector-info">
+                <h4>BMW 7 Series</h4>
+                <p>Executive Class</p>
+              </div>
+            </button>
+
+            <button
+              class="vehicle-selector"
+              data-model="https://modelviewer.dev/shared-assets/models/RobotExpressive.glb"
+              data-poster="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=80"
+              data-title="Range Rover"
+              data-subtitle="SUV Prestige"
+              data-description="Commanding SUV luxury for premium transfers, weddings, statement arrivals, and elevated travel comfort."
+              data-price="€480 / day"
+              data-category="Luxury SUV"
+              data-transmission="Automatic"
+              data-usecase="Arrival / Event"
+              data-experience="VIP SUV Experience"
+              data-badge-top="Luxury SUV"
+              data-badge-bottom="Road Presence"
+            >
+              <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=500&q=80" alt="Range Rover">
+              <div class="vehicle-selector-info">
+                <h4>Range Rover</h4>
+                <p>Luxury SUV</p>
+              </div>
+            </button>
+
+            <button
+              class="vehicle-selector"
+              data-model="https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+              data-poster="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1200&q=80"
+              data-title="Cadillac Escalade"
+              data-subtitle="VIP SUV"
+              data-description="Large-format VIP SUV luxury designed for executive groups, airport transfers, and powerful road presence."
+              data-price="€520 / day"
+              data-category="Executive SUV"
+              data-transmission="Automatic"
+              data-usecase="VIP Transfer"
+              data-experience="Group Luxury Travel"
+              data-badge-top="VIP SUV"
+              data-badge-bottom="Executive Group Travel"
+            >
+              <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=500&q=80" alt="Cadillac Escalade">
+              <div class="vehicle-selector-info">
+                <h4>Cadillac Escalade</h4>
+                <p>Executive SUV</p>
+              </div>
+            </button>
+
+            <button
+              class="vehicle-selector"
+              data-model="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+              data-poster="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80"
+              data-title="Audi A8"
+              data-subtitle="Prestige Sedan"
+              data-description="Elegant understated luxury for premium city movement, event arrivals, and executive travel with class."
+              data-price="€370 / day"
+              data-category="Luxury Sedan"
+              data-transmission="Automatic"
+              data-usecase="Urban / Event"
+              data-experience="Refined City Luxury"
+              data-badge-top="Prestige Sedan"
+              data-badge-bottom="Urban Executive"
+            >
+              <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=500&q=80" alt="Audi A8">
+              <div class="vehicle-selector-info">
+                <h4>Audi A8</h4>
+                <p>Prestige Sedan</p>
+              </div>
+            </button>
+
+            <button
+              class="vehicle-selector"
+              data-model="https://modelviewer.dev/shared-assets/models/RobotExpressive.glb"
+              data-poster="https://images.unsplash.com/photo-1486496572940-2bb2341fdbdf?auto=format&fit=crop&w=1200&q=80"
+              data-title="Rolls-Royce Ghost"
+              data-subtitle="Ultra Luxury"
+              data-description="Ultra-luxury prestige for weddings, VIP occasions, ceremonial arrivals, and unforgettable premium presentation."
+              data-price="€850 / day"
+              data-category="Prestige Class"
+              data-transmission="Automatic"
+              data-usecase="Wedding / VIP"
+              data-experience="Ceremonial Luxury"
+              data-badge-top="Ultra Luxury"
+              data-badge-bottom="Prestige Arrival"
+            >
+              <img src="https://images.unsplash.com/photo-1486496572940-2bb2341fdbdf?auto=format&fit=crop&w=500&q=80" alt="Rolls Royce Ghost">
+              <div class="vehicle-selector-info">
+                <h4>Rolls-Royce Ghost</h4>
+                <p>Prestige Class</p>
+              </div>
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Spec Ribbon -->
+    <section class="fleet-ribbon">
+      <div class="container fleet-ribbon-grid reveal-up">
+        <div class="ribbon-item">
+          <h4>Luxury Interior</h4>
+          <p>Comfort-centered cabin experience</p>
+        </div>
+        <div class="ribbon-item">
+          <h4>Flexible Usage</h4>
+          <p>Business, wedding, airport, VIP</p>
+        </div>
+        <div class="ribbon-item">
+          <h4>Concierge Support</h4>
+          <p>Premium coordination at every step</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection Grid -->
+    <section class="fleet-collection section-space">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="section-tag">Full Collection</p>
+          <h2>Explore More of the Veloura Fleet</h2>
+          <p>
+            A premium collection of executive sedans, luxury SUVs, and prestige vehicles tailored for refined travel.
+          </p>
+        </div>
+
+        <div class="fleet-collection-grid">
+          <article class="collection-card reveal-up">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80" alt="Mercedes S-Class">
+            <div class="collection-card-content">
+              <h3>Mercedes S-Class</h3>
+              <p>Flagship luxury for executive travel and chauffeur-led arrivals.</p>
+            </div>
+          </article>
+
+          <article class="collection-card reveal-up">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80" alt="BMW 7 Series">
+            <div class="collection-card-content">
+              <h3>BMW 7 Series</h3>
+              <p>Executive comfort with modern road presence and premium detailing.</p>
+            </div>
+          </article>
+
+          <article class="collection-card reveal-up">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=80" alt="Range Rover">
+            <div class="collection-card-content">
+              <h3>Range Rover</h3>
+              <p>Statement SUV luxury for elevated city and event experiences.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="fleet-cta section-space">
+      <div class="container reveal-up">
+        <div class="fleet-cta-box">
+          <p class="section-tag">Reserve Prestige</p>
+          <h2>Travel With the Presence You Want to Leave Behind.</h2>
+          <p>
+            Explore the showroom, choose your vehicle, and reserve a premium mobility experience with Veloura Drive.
+          </p>
+          <div class="fleet-cta-actions">
+            <a href="booking.html" class="btn btn-gold">Book Now</a>
+            <a href="contact.html" class="btn btn-outline">Request Custom Service</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+  <div id="toast" class="toast"></div>
+
+  <div id="footer"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/fleet.js"></script>
+</body>
+</html>
